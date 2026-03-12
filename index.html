@@ -55,13 +55,13 @@
       <div class="container is-size-5">
         <div class="navbar-menu">
           <div class="navbar-end">
-            <a class="navbar-item pl-4 pr-4" href="https://arxiv.org/abs/2509.13833">
+            <a class="navbar-item pl-4 pr-4" href="https://zzk273.github.io/LATENT/">
               <span class="icon" style="margin-right:5px;">
                 <img src="./static/images/pdf.svg" alt="PDF" />
               </span>
               <span>Paper</span>
             </a>
-            <a class="navbar-item  pl-4 pr-4" href="https://arxiv.org/abs/2509.13833">
+            <a class="navbar-item  pl-4 pr-4" href="https://zzk273.github.io/LATENT/">
               <span class="icon" style="margin-right:5px;">
                 <img src="./static/images/arxiv.svg" alt="ArXiv" />
               </span>
@@ -107,7 +107,7 @@
         <div class="publication-links">
           <!-- PDF Link. -->
           <span class="link-block">
-            <a href="https://arxiv.org/abs/2509.13833" class="external-link button is-normal is-rounded is-dark">
+            <a href="https://zzk273.github.io/LATENT/" class="external-link button is-normal is-rounded is-dark">
               <span class="icon">
                 <img src="./static/images/pdf.svg" alt="PDF" />
               </span>
@@ -115,7 +115,7 @@
             </a>
           </span>
           <span class="link-block">
-            <a href="https://arxiv.org/abs/2509.13833" class="external-link button is-normal is-rounded is-dark">
+            <a href="https://zzk273.github.io/LATENT/" class="external-link button is-normal is-rounded is-dark">
               <span class="icon">
                 <img src="./static/images/arxiv.svg" alt="ArXiv" />
               </span>
@@ -171,7 +171,7 @@
       <a href="https://leolyliu.github.io/">Yun Liu</a><sup>1,3</sup>, <a href="https://scholar.google.com/citations?user=tM-mEZcAAAAJ&hl=zh-CN">Chenghuai Lin</a><sup>3</sup>, <a href="https://axian12138.github.io/">Han Xue</a><sup>1,3</sup>, 
       <a href="https://zczeng.com/">Zicheng Zeng</a><sup>3</sup>, <a href="https://qizekun.github.io/">Zekun Qi</a><sup>1,3</sup>, Shaolin Zheng<sup>3</sup>,
       Qing Luan<sup>3</sup>, <a href="https://wangjingbo1219.github.io/">Jingbo Wang</a><sup>5</sup>,
-      <a href="https://scholar.google.com/citations?user=jSwNd3MAAAAJ&hl=en">Junliang Xing</a><sup>1</sup>, <a href="https://hughw19.github.io/">He Wang</a><sup>2,3</sup>, <a href="https://ericyi.github.io/">Li Yi</a><sup>1,4</sup>
+      <a href="https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/">Junliang Xing</a><sup>1</sup>, <a href="https://hughw19.github.io/">He Wang</a><sup>2,3</sup>, <a href="https://ericyi.github.io/">Li Yi</a><sup>1,4</sup>
     </p>
     <p class="is-size-4">
       <sup>1</sup>Tsinghua University, <sup>2</sup>Peking University, <sup>3</sup>Galbot, 
@@ -216,18 +216,17 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            A foundational humanoid motion tracker is expected to be able to track diverse, highly dynamic, 
-            and contact-rich motions. More importantly, it needs to operate stably in real-world scenarios 
-            against various dynamics disturbances, including terrains, external forces, and physical property 
-            changes for general practical use. To achieve this goal, we propose Any2Track (Track Any motions 
-            under Any disturbances), a two-stage RL framework to track various motions under multiple disturbances
-            in the real world. Any2Track reformulates dynamics adaptability as an additional capability on top
-            of basic action execution and consists of two key components: AnyTracker and AnyAdapter. AnyTracker
-            is a general motion tracker with a series of careful designs to track various motions within
-            a single policy. AnyAdapter is a history-informed adaptation module that endows the tracker with 
-            online dynamics adaptability to overcome the sim2real gap and multiple real-world disturbances. 
-            We deploy Any2Track on Unitree G1 hardware and achieve a successful sim2real transfer in a zero-shot 
-            manner. Any2Track performs exceptionally well in tracking various motions under multiple real-world disturbances.
+            Human athletes demonstrate versatile and highly-dynamic tennis skills to successfully conduct competitive rallies with a high-speed tennis ball. 
+            However, reproducing such behaviors on humanoid robots is difficult, partially due to the lack of perfect humanoid action data or human kinematic 
+            motion data in tennis scenarios as reference. In this work, we propose LATENT, a system that Learns Athletic humanoid 
+            TEnnis skills from imperfect human motioN daTa. 
+            The imperfect human motion data consist only of motion fragments that capture the primitive skills used when playing tennis rather than precise 
+            and complete human-tennis motion sequences from real-world tennis matches, thereby significantly reducing the difficulty of data collection. Our 
+            key insight is that, despite being imperfect, such quasi-realistic data still provide priors about human primitive skills in tennis scenarios. 
+            With further correction and composition, we learn a humanoid policy that can consistently strike incoming balls under a wide range of conditions 
+            and return them to target locations, while preserving natural motion styles.
+            We also propose a series of designs for robust sim-to-real transfer and deploy our policy on the Unitree G1 humanoid robot. Our method achieves 
+            surprising results in the real world and can stably sustain multi-shot rallies with human players.
           </p>
         </div>
       </div>
@@ -263,15 +262,7 @@
     <h2 class="title is-3 is-size-4-mobile">BibTeX</h2>
     <pre class="is-hidden-mobile">
       <code>
-      @misc{zhang2025trackmotionsdisturbances,
-      title={Track Any Motions under Any Disturbances}, 
-      author={Zhikai Zhang and Jun Guo and Chao Chen and Jilong Wang and Chenghuai Lin and Yunrui Lian and Han Xue and Zhenrong Wang and Maoqi Liu and Huaping Liu and He Wang and Li Yi},
-      year={2025},
-      eprint={2509.13833},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2509.13833}, 
-    }
+
       </code></pre>
   </div>
 </section>
